@@ -1,0 +1,5 @@
+segment,customers,avg_touchpoints,avg_recency_days,total_revenue_inr
+Engaged Non-Buyers,15396,4.67,86.78,0.0
+High-Value Buyers,5627,4.37,72.39,27321582.16
+Low-Engagement Prospects,16882,2.59,89.14,0.0
+Standard Buyers,2095,2.9,126.57,10168572.62
