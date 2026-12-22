@@ -29,3 +29,27 @@ DATA_PROJECT/
 ├── .gitignore
 ├── requirements.txt
 └── README.md
+```
+
+## Quick Start (How to Run)
+
+```bash
+# 1. Install dependencies
+pip install -r requirements.txt
+
+# 2. Generate raw datasets (optional if already present)
+python src/generate_data.py
+
+# 3. Run ETL pipeline (loads star schema into MySQL)
+python src/etl_pipeline.py
+
+# 4. Run attribution models (Last-Click, Linear, Time-Decay, Markov Chain)
+python src/attribution_models.py
+
+# 5. Run statistical & data quality validation
+python src/stats_validation.py
+
+# 6. Launch interactive Streamlit dashboard
+streamlit run app/dashboard.py
+```
+
